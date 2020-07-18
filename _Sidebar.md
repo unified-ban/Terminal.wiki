@@ -1,3 +1,5 @@
 * [Dashboard](https://unifiedban.solutions)
 * [News](https://t.me/unifiedban_news)
 * [Support group](https://t.me/unifiedban_group)
+* [Report Bug](https://github.com/unified-ban/Terminal/issues/new/choose)
+* [Feature request](https://github.com/unified-ban/Terminal/issues/new/choose)
