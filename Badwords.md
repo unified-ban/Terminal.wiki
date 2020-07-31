@@ -1,5 +1,8 @@
 Through this filter it is possible to **ban some words** from your Telegram group.
 
+## Behavior
+When a user (not admin) sends one of the banned words, the message is deleted.
+
 ## Permissions
 * User should be admin group
 
