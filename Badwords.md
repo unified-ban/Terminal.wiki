@@ -1,10 +1,13 @@
 Through this filter it is possible to **ban some words** from your Telegram group.
 
 ## Behavior
-When a user (not admin) sends one of the banned words, the message is deleted.
+When a user (not admin) sends one of the banned words, the bot deletes the message.
 
 ## Permissions
 * User should be admin group
+
+## Trust factor
+This filter do not impact user Trust factor.
 
 ## Syntax
 ```
