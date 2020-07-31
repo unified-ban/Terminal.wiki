@@ -7,7 +7,7 @@ When a user (not admin) sends one of the banned words, the bot deletes the messa
 * User should be admin group
 
 ## Trust factor
-This filter do not impact user Trust factor.
+This filter **do not** impact user Trust factor.
 
 ## Syntax
 ```
